@@ -2,7 +2,7 @@
 
 ### Hi, I'm Majed 👋
 
-Software engineer and full-stack developer in Riyadh, currently at **IPS Solutions SA**.
+Software engineer and full-stack developer in Riyadh.
 I turn paper forms, scattered spreadsheets and manual follow-ups into working web and mobile apps.
 
 **My portfolio is a phone.** There's a lost bug hiding in it. Unlock it and see if you can catch it: **[majedsa.com](https://majedsa.com)**
